@@ -1,0 +1,23 @@
+# Configuration
+config/config.php
+.env
+
+# Uploads
+uploads/
+
+# Database Backups
+backup/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Vendor (optional - see note below)
+# vendor/
